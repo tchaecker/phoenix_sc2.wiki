@@ -3,7 +3,7 @@ Phoenix SC2 is built on a foundation of best practices that guide our developmen
 
 This revised text aims to be clear, comprehensive, and accessible to a wide audience, including those from various cultural and linguistic backgrounds. It encapsulates the ethos and practices of your project while being informative and engaging.
 ## Key Best Practices
-1.  **[Software Best Practices](https://github.com/tchaecker/phoenix_sc2/wiki/Best-Practices-in-Phoenix-SC2-Development)**: We prioritize clean, efficient coding standards and robust version control for reliable software development.
+1.  **[Software Best Practices](https://github.com/tchaecker/phoenix_sc2/wiki/Software-Best-Practices-in-Phoenix-SC2-Development)**: We prioritize clean, efficient coding standards and robust version control for reliable software development.
     Software Best Practices
 2.  **Inclusivity**: Our project embraces inclusivity at every level, ensuring our community and contributions are welcoming to all.
     
