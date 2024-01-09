@@ -1,5 +1,3 @@
-
-# Best Practices in Phoenix SC2 Development
 ## Introduction and intention
 Phoenix SC2 is built on a foundation of best practices that guide our development process. This evolving list reflects our commitment to continuous improvement in creating a program that connects Starcraft 2 (SC2) replays with AI. Credit goes to ChatGPT for substantial contributions, including the drafting of this page.
 
