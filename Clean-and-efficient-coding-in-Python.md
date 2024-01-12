@@ -3,7 +3,7 @@ In the Phoenix SC2 project, we are committed to writing Python code that is not 
 
 ## Code Readability and Style
 
-   - **PEP 8 Compliance**: Adhering to PEP 8, the Python style guide, is crucial for consistency and readability. This includes conventions on naming, indentation, line length, and more.
+   - **[PEP 8 Compliance](https://github.com/tchaecker/phoenix_sc2/wiki/PEP-8-Compliance)**: Adhering to PEP 8, the Python style guide, is crucial for consistency and readability. This includes conventions on naming, indentation, line length, and more.
    - **Example Code**: Provide examples of code snippets that follow PEP 8 guidelines.
    - **Tools for Enforcement**: Introduce tools like `flake8` or `pylint` which help in maintaining code style standards.
 
