@@ -17,7 +17,7 @@ In the Phoenix SC2 project, we are committed to writing Python code that is not 
 
    - **[Code Comments: Enhancing Code Understanding](https://github.com/tchaecker/phoenix_sc2/wiki/Code-Comments:-Enhancing-Code-Understanding)**: Emphasize the importance of inline comments for complex logic or important decisions.
    - **[Docstrings: Effective Documentation in Python](https://github.com/tchaecker/phoenix_sc2/wiki/Docstrings:-Effective-Documentation-in-Python)**: Guide on writing effective docstrings for functions, classes, and modules, following standards like Google or NumPy docstring format.
-   - **External Documentation**: Highlight the role of external documentation (like README files or dedicated docs) in complementing code comments and docstrings.
+   - **[External Documentation for Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/External-Documentation-for-Phoenix-SC2)**: Highlight the role of external documentation (like README files or dedicated docs) in complementing code comments and docstrings.
 
 ## Testing
 
