@@ -65,6 +65,6 @@ This page provides examples of Python code snippets that adhere to PEP 8 guideli
 
 These examples illustrate basic adherence to PEP 8 standards. For a full understanding, review the [PEP 8 document](https://www.python.org/dev/peps/pep-0008/).
 
-##Self-reference
+## Self-reference
 
 This page provides a quick reference for developers to check and write code that complies with PEP 8, enhancing readability and maintainability of the Phoenix SC2 project.
