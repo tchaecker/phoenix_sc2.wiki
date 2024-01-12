@@ -1,7 +1,7 @@
 ## Introduction
 In Phoenix SC2, we commit to high standards in software development. This page outlines our approach to clean coding, efficient use of Python, and robust version control using Git. Our practices are designed to ensure reliability, maintainability, and ease of collaboration.
 
-## Clean and Efficient Coding in Python
+## [Clean and Efficient Coding in Python](https://github.com/tchaecker/phoenix_sc2/wiki/Clean-and-efficient-coding-in-Python)
 
 -   **Code Readability and Style**: Adhere to PEP 8, the Python style guide, for consistent and readable code.
 -   **Modular Design**: Write modular code with clear separation of concerns for easier maintenance and testing.
