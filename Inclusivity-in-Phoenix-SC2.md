@@ -20,5 +20,5 @@ Our community guidelines emphasize respect, kindness, and constructive feedback.
 - [Creating Inclusive Open-Source Communities](https://opensource.guide/building-community/)
 - [Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/)
 
-##Conclusion
+## Conclusion
 Inclusivity enriches the Phoenix SC2 project, bringing a wealth of perspectives and ideas.
