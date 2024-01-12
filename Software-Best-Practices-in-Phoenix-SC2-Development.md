@@ -3,7 +3,7 @@ In Phoenix SC2, we commit to high standards in software development. This page o
 
 ## [Clean and Efficient Coding in Python](https://github.com/tchaecker/phoenix_sc2/wiki/Clean-and-efficient-coding-in-Python)
 
--   **Code Readability and Style**: Adhere to PEP 8, the Python style guide, for consistent and readable code.
+-   **[Code Readability and Style](https://github.com/tchaecker/phoenix_sc2/wiki/Clean-and-efficient-coding-in-Python#code-readability-and-style)**: Adhere to PEP 8, the Python style guide, for consistent and readable code.
 -   **Modular Design**: Write modular code with clear separation of concerns for easier maintenance and testing.
 -   **Documentation**: Document code clearly with comments and maintain comprehensive documentation for modules and functions.
 -   **Testing**: Employ unit testing to ensure code reliability and ease future changes. Use frameworks like `unittest` or `pytest`.
