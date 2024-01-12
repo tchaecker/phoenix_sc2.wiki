@@ -21,7 +21,7 @@ In the Phoenix SC2 project, we are committed to writing Python code that is not 
 
 ## Testing
 
-   - **Unit Testing**: Stress the importance of unit tests in verifying individual parts of the code.
+   - **[Unit Testing in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Unit-Testing-in-Phoenix-SC2)**: Stress the importance of unit tests in verifying individual parts of the code.
    - **Test Frameworks**: Introduce frameworks like `unittest` or `pytest` and provide examples of writing and running tests.
    - **Continuous Integration**: Briefly touch upon the role of Continuous Integration (CI) in automating testing and ensuring code quality.
 
