@@ -2,13 +2,17 @@
 
 Modular design in software engineering enhances code maintainability, scalability, and reusability. Key principles include:
 
-## 1. **Separation of Concerns:** Divide the program into distinct sections, each handling a specific aspect of the application’s functionality. This simplifies development and debugging.
+## 1. **Separation of Concerns:** 
+Divide the program into distinct sections, each handling a specific aspect of the application’s functionality. This simplifies development and debugging.
 
-## 2. **Reusability:** Modules should be written in a way that allows them to be reused in different parts of the application or in different projects.
+## 2. **Reusability:** 
+Modules should be written in a way that allows them to be reused in different parts of the application or in different projects.
 
-## 3. **Encapsulation:** Each module should encapsulate its data and expose only necessary parts to other modules, reducing dependencies and potential impact of changes.
+## 3. **Encapsulation:** 
+Each module should encapsulate its data and expose only necessary parts to other modules, reducing dependencies and potential impact of changes.
 
-## 4. **Interchangeability:** Modules should be designed so that they can be easily replaced or updated without affecting the rest of the system.
+## 4. **Interchangeability:** 
+Modules should be designed so that they can be easily replaced or updated without affecting the rest of the system.
 
 ## Further reading
 For further reading and a more profound understanding of modular design, consider these resources:
