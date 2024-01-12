@@ -25,4 +25,4 @@ Given the hierarchical structure of our wiki and the interconnected nature of th
 
 
 ## Conclusion
-By maintaining this hierarchical structure, you ensure that each aspect of your best practices is thoroughly covered and easily accessible. This approach supports a logical flow of information, from general principles to specific guidelines, making it easier for contributors to find and understand the information they need.
+By maintaining this hierarchical structure, we ensure that each aspect of our best practices is thoroughly covered and easily accessible. This approach supports a logical flow of information, from general principles to specific guidelines, making it easier for contributors to find and understand the information they need.
