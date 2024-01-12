@@ -23,7 +23,7 @@ In the Phoenix SC2 project, we are committed to writing Python code that is not 
 
    - **[Unit Testing in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Unit-Testing-in-Phoenix-SC2)**: Stress the importance of unit tests in verifying individual parts of the code.
    - **[Test Frameworks in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Test-Frameworks-in-Phoenix-SC2)**: Introduce frameworks like `unittest` or `pytest` and provide examples of writing and running tests.
-   - **Continuous Integration**: Briefly touch upon the role of Continuous Integration (CI) in automating testing and ensuring code quality.
+   - **[Continuous Integration in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Continuous-Integration-in-Phoenix-SC2)**: The role of Continuous Integration (CI) in automating testing and ensuring code quality.
 
 ## Conclusion
 By adhering to these guidelines for clean and efficient coding in Python, we ensure our codebase is robust, understandable, and easily maintainable. This approach is not just about writing code; it’s about writing code that stands the test of time and collaboration.
