@@ -9,7 +9,7 @@ In the Phoenix SC2 project, we are committed to writing Python code that is not 
 
 ## Modular Design
 
-   - **Principles of Modular Design**: Discuss the importance of writing modular code, with a focus on separation of concerns and reusability.
+   - **[Principles of Modular Design](https://github.com/tchaecker/phoenix_sc2/wiki/Principles-of-Modular-Design)**: Discuss the importance of writing modular code, with a focus on separation of concerns and reusability.
    - **Benefits**: Explain how modular design enhances readability, facilitates testing, and simplifies maintenance.
    - **Best Practices**: Share best practices and examples of modular coding in Python.
 
