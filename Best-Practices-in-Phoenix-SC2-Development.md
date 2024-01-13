@@ -11,7 +11,7 @@ This revised text aims to be clear, comprehensive, and accessible to a wide audi
     
 4.  **[Legal and Copyright Considerations in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Legal-and-Copyright-Considerations-in-Phoenix-SC2)**: Adherence to legal standards and respect for intellectual property are paramount in our work.
     
-5.  **Performance Optimization**: Efficiency and effectiveness are key; we continually strive to optimize our software for peak performance.
+5.  **[Performance Optimization in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Performance-Optimization-in-Phoenix-SC2)**: Efficiency and effectiveness are key; we continually strive to optimize our software for peak performance.
     
 6.  **Future-Proofing**: Our architecture is built with scalability and adaptability in mind, ensuring longevity and relevance.
     
