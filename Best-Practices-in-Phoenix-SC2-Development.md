@@ -7,7 +7,7 @@ This revised text aims to be clear, comprehensive, and accessible to a wide audi
     Software Best Practices
 2.  **[Inclusivity in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Inclusivity-in-Phoenix-SC2)**: Our project embraces inclusivity at every level, ensuring our community and contributions are welcoming to all.
     
-3.  **Language and Design**: We use clear, accessible language and thoughtful design principles, making our project user-friendly and engaging.
+3.  **[Language and Design in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Language-and-Design-in-Phoenix-SC2)**: We use clear, accessible language and thoughtful design principles, making our project user-friendly and engaging.
     
 4.  **Legal and Copyright Considerations**: Adherence to legal standards and respect for intellectual property are paramount in our work.
     
