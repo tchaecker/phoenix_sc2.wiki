@@ -13,7 +13,7 @@ This revised text aims to be clear, comprehensive, and accessible to a wide audi
     
 5.  **[Performance Optimization in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Performance-Optimization-in-Phoenix-SC2)**: Efficiency and effectiveness are key; we continually strive to optimize our software for peak performance.
     
-6.  **Future-Proofing**: Our architecture is built with scalability and adaptability in mind, ensuring longevity and relevance.
+6.  **[Future‐Proofing in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Future%E2%80%90Proofing-in-Phoenix-SC2)**: Our architecture is built with scalability and adaptability in mind, ensuring longevity and relevance.
     
 7.  **Documentation for Continuity**: Comprehensive documentation is provided to ensure the project can be easily understood and continued by others.
     
