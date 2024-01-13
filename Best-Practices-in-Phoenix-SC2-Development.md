@@ -9,7 +9,7 @@ This revised text aims to be clear, comprehensive, and accessible to a wide audi
     
 3.  **[Language and Design in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Language-and-Design-in-Phoenix-SC2)**: We use clear, accessible language and thoughtful design principles, making our project user-friendly and engaging.
     
-4.  **Legal and Copyright Considerations**: Adherence to legal standards and respect for intellectual property are paramount in our work.
+4.  **[Legal and Copyright Considerations in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Legal-and-Copyright-Considerations-in-Phoenix-SC2)**: Adherence to legal standards and respect for intellectual property are paramount in our work.
     
 5.  **Performance Optimization**: Efficiency and effectiveness are key; we continually strive to optimize our software for peak performance.
     
