@@ -17,7 +17,7 @@ This revised text aims to be clear, comprehensive, and accessible to a wide audi
     
 7.  **[Documentation for Continuity in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Documentation-for-Continuity-in-Phoenix-SC2)**: Comprehensive documentation is provided to ensure the project can be easily understood and continued by others.
     
-8.  **[Security Practices in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Security-Practices-in-Phoenix-SC2)s**: We implement robust security measures to protect against vulnerabilities and maintain the integrity of our software.
+8.  **[Security Practices in Phoenix SC2](https://github.com/tchaecker/phoenix_sc2/wiki/Security-Practices-in-Phoenix-SC2)**: We implement robust security measures to protect against vulnerabilities and maintain the integrity of our software.
     
 9.  **Accessibility**: Our interfaces and documentation are designed to be accessible to all users, including those with disabilities.
     
